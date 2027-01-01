@@ -2,7 +2,7 @@
 
 Virtual audio cables for PipeWire, like VB-Audio Cable on Windows, with a
 GTK window built for screen readers (Orca, Cthulhu). Keyboard first,
-Barnard-style: Tab moves between views, F10 opens the Actions menu,
+Barnard-style: Tab moves between views, Alt by itself or F10 opens the Actions menu,
 F1 opens keyboard help.
 
 Each cable makes two devices:
